@@ -1,6 +1,13 @@
 {
  "changelog": [
   {
+   "date": "2026-12-09",
+   "version": "v1.8",
+   "changes": [
+    "7-day error band 5.48 -> 4.97 Rs/kg (80th percentile of scored live errors)."
+   ]
+  },
+  {
    "date": "2026-12-08",
    "version": "v1.7",
    "changes": [
@@ -233,8 +240,8 @@
   "latest_month": "2026-10",
   "latest_gap_pct": -6.4
  },
- "version": "v1.7",
- "updated_ist": "2026-12-09 02:33 IST",
+ "version": "v1.8",
+ "updated_ist": "2026-12-09 21:18 IST",
  "horizons": {
   "7": {
    "lag_days": 0,
@@ -256,8 +263,8 @@
    "train_n": 0,
    "train_rmse_pct": 0.0,
    "train_first": "2022-12-16",
-   "train_last": "2026-12-08",
-   "error_band_rs": 5.48,
+   "train_last": "2026-12-09",
+   "error_band_rs": 4.97,
    "error_band_basis": "80th percentile of scored live errors"
   },
   "30": {
@@ -280,7 +287,7 @@
    "train_n": 0,
    "train_rmse_pct": 0.0,
    "train_first": "2022-12-16",
-   "train_last": "2026-12-08",
+   "train_last": "2026-12-09",
    "error_band_rs": 5.4,
    "error_band_basis": "80th percentile of back-test errors (too few live results yet)"
   }
@@ -308,7 +315,7 @@
    "err_band_rs": 5.4
   }
  },
- "data_last_date": "2026-12-08",
+ "data_last_date": "2026-12-09",
  "formula": "STTIE prediction ledger, scoring and learning. Numbers only from data/live.json (public sources).\nNo AI is used anywhere here; every number is plain arithmetic or least squares, written to JSON.\n\nTarget: China-cost-based POY estimate in Rs/kg, ex-VAT, ex-GST\n  PET cost  = (0.865*PTA + 0.335*MEG) / 1.13 * (INR per CNY) / 1000\n  spread    = median over last 60 trading days of (PSF/1.13*INRperCNY/1000 - PET cost)   [China market spread, proxy]\n  POY est.  = PET cost + spread\nForecast of PET % change over h days (h = 7, 30):\n  dPET% = w_mom * (PET % change over last h days)\n        + w_brent * (Brent % change over the h days ending L days ago)\n        + w_fx * (INR-per-CNY % change over last h days)\n  weights re-fitted every run by ridge least squares on realised history (heavy shrinkage toward 'no change');\n  Brent lag L re-chosen every run from {0,3,7,14,21} days by best fit on realised history.",
  "band_pct": {
   "7": 1.0,
@@ -322,13 +329,13 @@
    "band_pct": 1.0
   },
   "backtest": {
-   "n": 708,
+   "n": 709,
    "start": "2023-12-27",
-   "hit_rate": 42.7,
+   "hit_rate": 42.6,
    "by_call": {
     "buy now": {
-     "n": 227,
-     "hit_rate": 45.8
+     "n": 228,
+     "hit_rate": 45.6
     },
     "buy small": {
      "n": 269,
@@ -359,6 +366,6 @@
   "30-day fx: weight set to 0: out-of-sample error was Rs 3.61/kg with it and Rs 3.57/kg without it, so it did not cut error by at least 1%.",
   "30-day: no variable has proven predictive value yet, so the forecast is 'no change' and the app makes no strong buy/wait call.",
   "Import check back-test: the month-ahead 'import gap' call (it assumes this month's gap persists) held 78.6% of the time over 42 months. Latest gap -6.4% (2026-10): imports look dearer than usual.",
-  "Rule of thumb 1 ('mills follow PTA/MEG within a week') back-test since 2023-12-27: right 42.7% of 708 days (buy now: 45.8% of 227, buy small: 43.1% of 269, wait: 38.7% of 212). On China data, not Indian mill quotes."
+  "Rule of thumb 1 ('mills follow PTA/MEG within a week') back-test since 2023-12-27: right 42.6% of 709 days (buy now: 45.6% of 228, buy small: 43.1% of 269, wait: 38.7% of 212). On China data, not Indian mill quotes."
  ]
 }

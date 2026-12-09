@@ -1,0 +1,192 @@
+{
+ "changelog": [
+  {
+   "date": "2026-12-09",
+   "version": "v1.8",
+   "changes": [
+    "7-day error band 5.48 -> 4.97 Rs/kg (80th percentile of scored live errors)."
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "version": "v1.7",
+   "changes": [
+    "7-day error band 6.0 -> 5.48 Rs/kg (80th percentile of scored live errors)."
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "version": "v1.6",
+   "changes": [
+    "7-day error band 6.36 -> 6.0 Rs/kg (80th percentile of scored live errors)."
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "version": "v1.5",
+   "changes": [
+    "7-day error band 6.72 -> 6.36 Rs/kg (80th percentile of scored live errors)."
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "version": "v1.4",
+   "changes": [
+    "7-day Brent weight 0.0716 -> 0.0 after re-fitting on 0 realised outcomes (data to 2026-12-03).",
+    "7-day brent: lost its weight (weight set to 0: out-of-sample error was Rs 1.82/kg with it and Rs 1.8/kg without it, so it did not cut error by at least 1%).",
+    "7-day error band 6.98 -> 6.72 Rs/kg (80th percentile of scored live errors)."
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "version": "v1.3",
+   "changes": [
+    "7-day error band 2.87 -> 6.98 Rs/kg (80th percentile of scored live errors)."
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "version": "v1.2",
+   "changes": [
+    "7-day Brent weight 0.0 -> 0.0726 after re-fitting on 949 realised outcomes (data to 2026-11-25).",
+    "7-day brent: earned weight (earned weight: out-of-sample error Rs 1.74/kg with it vs Rs 1.78/kg without it)."
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "version": "v1.1",
+   "changes": [
+    "7-day model first fitted: no variable (momentum, Brent, FX) beat 'assume no change' out of sample, so all weights are 0 and the forecast is 'no change'.",
+    "30-day model first fitted: no variable (momentum, Brent, FX) beat 'assume no change' out of sample, so all weights are 0 and the forecast is 'no change'."
+   ]
+  }
+ ],
+ "version": "v1.8",
+ "updated_ist": "2026-12-09 21:18 IST",
+ "horizons": {
+  "7": {
+   "lag_days": 0,
+   "gate": {
+    "mask": [
+     0,
+     0,
+     0
+    ],
+    "why": {
+     "momentum": "weight set to 0: out-of-sample error was Rs 1.83/kg with it and Rs 1.81/kg without it, so it did not cut error by at least 1%",
+     "brent": "weight set to 0: out-of-sample error was Rs 1.81/kg with it and Rs 1.79/kg without it, so it did not cut error by at least 1%",
+     "fx": "weight set to 0: out-of-sample error was Rs 1.79/kg with it and Rs 1.79/kg without it, so it did not cut error by at least 1%"
+    }
+   },
+   "w_momentum": 0.0,
+   "w_brent": 0.0,
+   "w_fx": 0.0,
+   "train_n": 0,
+   "train_rmse_pct": 0.0,
+   "train_first": "2022-12-16",
+   "train_last": "2026-12-09",
+   "error_band_rs": 4.97,
+   "error_band_basis": "80th percentile of scored live errors"
+  },
+  "30": {
+   "lag_days": 0,
+   "gate": {
+    "mask": [
+     0,
+     0,
+     0
+    ],
+    "why": {
+     "momentum": "earned weight: out-of-sample error Rs 3.77/kg with it vs Rs 3.81/kg without it; but the combined model (Rs 3.57/kg) still did not beat 'assume no change' (Rs 3.49/kg), so weight set to 0",
+     "brent": "weight set to 0: out-of-sample error was Rs 3.77/kg with it and Rs 3.61/kg without it, so it did not cut error by at least 1%",
+     "fx": "weight set to 0: out-of-sample error was Rs 3.61/kg with it and Rs 3.57/kg without it, so it did not cut error by at least 1%"
+    }
+   },
+   "w_momentum": 0.0,
+   "w_brent": 0.0,
+   "w_fx": 0.0,
+   "train_n": 0,
+   "train_rmse_pct": 0.0,
+   "train_first": "2022-12-16",
+   "train_last": "2026-12-09",
+   "error_band_rs": 5.4,
+   "error_band_basis": "80th percentile of back-test errors (too few live results yet)"
+  }
+ },
+ "spread_rs": 11.12,
+ "backtest": {
+  "7": {
+   "n": 142,
+   "start": "2023-12-27",
+   "end": "2026-11-27",
+   "hit_rate": 34.5,
+   "naive_hit_rate": 34.5,
+   "mae_rs": 1.79,
+   "naive_mae_rs": 1.79,
+   "err_band_rs": 2.94
+  },
+  "30": {
+   "n": 139,
+   "start": "2023-12-27",
+   "end": "2026-11-06",
+   "hit_rate": 38.1,
+   "naive_hit_rate": 38.1,
+   "mae_rs": 3.49,
+   "naive_mae_rs": 3.49,
+   "err_band_rs": 5.4
+  }
+ },
+ "data_last_date": "2026-12-09",
+ "formula": "STTIE prediction ledger, scoring and learning. Numbers only from data/live.json (public sources).\nNo AI is used anywhere here; every number is plain arithmetic or least squares, written to JSON.\n\nTarget: China-cost-based POY estimate in Rs/kg, ex-VAT, ex-GST\n  PET cost  = (0.865*PTA + 0.335*MEG) / 1.13 * (INR per CNY) / 1000\n  spread    = median over last 60 trading days of (PSF/1.13*INRperCNY/1000 - PET cost)   [China market spread, proxy]\n  POY est.  = PET cost + spread\nForecast of PET % change over h days (h = 7, 30):\n  dPET% = w_mom * (PET % change over last h days)\n        + w_brent * (Brent % change over the h days ending L days ago)\n        + w_fx * (INR-per-CNY % change over last h days)\n  weights re-fitted every run by ridge least squares on realised history (heavy shrinkage toward 'no change');\n  Brent lag L re-chosen every run from {0,3,7,14,21} days by best fit on realised history.",
+ "band_pct": {
+  "7": 1.0,
+  "30": 2.0
+ },
+ "cc_spread_assumption_pct": 4.0,
+ "rule1": {
+  "params": {
+   "days": 7,
+   "pass_pct": 100,
+   "band_pct": 1.0
+  },
+  "backtest": {
+   "n": 709,
+   "start": "2023-12-27",
+   "hit_rate": 42.6,
+   "by_call": {
+    "buy now": {
+     "n": 228,
+     "hit_rate": 45.6
+    },
+    "buy small": {
+     "n": 269,
+     "hit_rate": 43.1
+    },
+    "wait": {
+     "n": 212,
+     "hit_rate": 38.7
+    }
+   },
+   "note": "Back-test on China futures data (PSF-based POY estimate as the 'price'), not on Indian mill quotes."
+  },
+  "text": "Mills (e.g. Reliance) pass PTA/MEG cost changes into POY within about 7 days, so last week's raw-material move shows where yarn is going next week."
+ },
+ "import_gap_backtest": {
+  "n": 42,
+  "hit_rate": 78.6
+ },
+ "lessons": [
+  "7-day back-test (2023-12-27 to 2026-11-27, 142 calls): direction right 34.5% vs 34.5% for 'assume no change'; average error Rs 1.79/kg vs Rs 1.79/kg for 'no change'. The model does NOT beat 'no change' yet, so treat its calls as weak.",
+  "7-day momentum: weight set to 0: out-of-sample error was Rs 1.83/kg with it and Rs 1.81/kg without it, so it did not cut error by at least 1%.",
+  "7-day brent: weight set to 0: out-of-sample error was Rs 1.81/kg with it and Rs 1.79/kg without it, so it did not cut error by at least 1%.",
+  "7-day fx: weight set to 0: out-of-sample error was Rs 1.79/kg with it and Rs 1.79/kg without it, so it did not cut error by at least 1%.",
+  "7-day: no variable has proven predictive value yet, so the forecast is 'no change' and the app makes no strong buy/wait call.",
+  "30-day back-test (2023-12-27 to 2026-11-06, 139 calls): direction right 38.1% vs 38.1% for 'assume no change'; average error Rs 3.49/kg vs Rs 3.49/kg for 'no change'. The model does NOT beat 'no change' yet, so treat its calls as weak.",
+  "30-day momentum: earned weight: out-of-sample error Rs 3.77/kg with it vs Rs 3.81/kg without it; but the combined model (Rs 3.57/kg) still did not beat 'assume no change' (Rs 3.49/kg), so weight set to 0.",
+  "30-day brent: weight set to 0: out-of-sample error was Rs 3.77/kg with it and Rs 3.61/kg without it, so it did not cut error by at least 1%.",
+  "30-day fx: weight set to 0: out-of-sample error was Rs 3.61/kg with it and Rs 3.57/kg without it, so it did not cut error by at least 1%.",
+  "30-day: no variable has proven predictive value yet, so the forecast is 'no change' and the app makes no strong buy/wait call.",
+  "Import check back-test: the month-ahead 'import gap' call (it assumes this month's gap persists) held 78.6% of the time over 42 months. Latest gap -6.4% (2026-10): imports look dearer than usual.",
+  "Rule of thumb 1 ('mills follow PTA/MEG within a week') back-test since 2023-12-27: right 42.6% of 709 days (buy now: 45.6% of 228, buy small: 43.1% of 269, wait: 38.7% of 212). On China data, not Indian mill quotes."
+ ]
+}
