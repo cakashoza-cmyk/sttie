@@ -53,9 +53,9 @@ id,kind,made_on,horizon_days,target_date,model_version,buy_call,direction,pred_p
 2026-12-14-7d,model,2026-12-14,7,2026-12-21,v1.10,buy as needed,flat,0.0,90.1,,6.0,,False,True,2026-12-21,93.79,-3.69,False,False,,90.1,78.98
 2026-12-14-30d,model,2026-12-14,30,2027-01-13,v1.10,buy as needed,flat,0.0,90.1,,5.44,imports look dearer than usual,False,,,,,,,,90.1,78.98
 2026-12-14-rule1,rule1,2026-12-14,7,2026-12-21,v1.10,wait,,,,-7.82,,,,True,2026-12-21,93.79,-11.51,,False,,90.1,78.98
-2026-12-15-7d,model,2026-12-15,7,2026-12-22,v1.11,buy as needed,flat,0.0,89.74,,6.43,,False,,,,,,,,89.74,78.73
+2026-12-15-7d,model,2026-12-15,7,2026-12-22,v1.11,buy as needed,flat,0.0,89.74,,6.43,,False,True,2026-12-22,94.38,-4.64,False,False,,89.74,78.73
 2026-12-15-30d,model,2026-12-15,30,2027-01-14,v1.11,buy as needed,flat,0.0,89.74,,5.44,imports look dearer than usual,False,,,,,,,,89.74,78.73
-2026-12-15-rule1,rule1,2026-12-15,7,2026-12-22,v1.11,wait,,,,-6.12,,,,,,,,,,,89.74,78.73
+2026-12-15-rule1,rule1,2026-12-15,7,2026-12-22,v1.11,wait,,,,-6.12,,,,True,2026-12-22,94.38,-10.76,,False,,89.74,78.73
 2026-12-16-7d,model,2026-12-16,7,2026-12-23,v1.12,buy as needed,flat,0.0,91.11,,6.73,,False,,,,,,,,91.11,80.1
 2026-12-16-30d,model,2026-12-16,30,2027-01-15,v1.12,buy as needed,flat,0.0,91.11,,5.44,imports look dearer than usual,False,,,,,,,,91.11,80.1
 2026-12-16-rule1,rule1,2026-12-16,7,2026-12-23,v1.12,wait,,,,-6.03,,,,,,,,,,,91.11,80.1
@@ -68,3 +68,6 @@ id,kind,made_on,horizon_days,target_date,model_version,buy_call,direction,pred_p
 2026-12-21-7d,model,2026-12-21,7,2026-12-28,v1.13,buy as needed,flat,-0.08,93.72,,6.82,,True,,,,,,,,93.79,82.83
 2026-12-21-30d,model,2026-12-21,30,2027-01-20,v1.13,buy as needed,flat,-0.0,93.79,,5.63,imports look dearer than usual,False,,,,,,,,93.79,82.83
 2026-12-21-rule1,rule1,2026-12-21,7,2026-12-28,v1.13,buy now,,,,3.09,,,,,,,,,,,93.79,82.83
+2026-12-22-7d,model,2026-12-22,7,2026-12-29,v1.14,buy as needed,flat,0.0,94.38,,6.87,,False,,,,,,,,94.38,83.42
+2026-12-22-30d,model,2026-12-22,30,2027-01-21,v1.14,buy as needed,flat,0.0,94.38,,5.63,imports look dearer than usual,False,,,,,,,,94.38,83.42
+2026-12-22-rule1,rule1,2026-12-22,7,2026-12-29,v1.14,buy now,,,,4.47,,,,,,,,,,,94.38,83.42
