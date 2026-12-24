@@ -505,7 +505,16 @@
 "import_rs": 98.56,
 "gap_month": "2026-10",
 "gap_pct": -6.4
-}
+},
+"scored": true,
+"realised_on": "2026-12-24",
+"realised_poy_rs": 94.35,
+"realised_pct": 2.17,
+"error_rs": -0.93,
+"hit_direction": false,
+"hit_buy_call": true,
+"hit_import": true,
+"within_band": true
 },
 {
 "id": "2026-11-24-rule1",
@@ -2610,7 +2619,16 @@
 "import_rs": 99.85,
 "gap_month": "2026-11",
 "gap_pct": -3.12
-}
+},
+"scored": true,
+"realised_on": "2026-12-24",
+"realised_poy_rs": 94.35,
+"realised_pct": -0.22,
+"error_rs": -0.23,
+"hit_direction": true,
+"hit_buy_call": true,
+"hit_import": null,
+"within_band": true
 },
 {
 "id": "2026-12-17-30d",
@@ -2677,7 +2695,13 @@
 "pet_rs_n_days_ago": 86.38,
 "poy_rs": 94.64,
 "spread_rs": 11.01
-}
+},
+"scored": true,
+"realised_on": "2026-12-24",
+"realised_poy_rs": 94.35,
+"realised_move_rs": -0.29,
+"error_rs": -2.46,
+"hit_buy_call": true
 },
 {
 "id": "2026-12-18-7d",
@@ -3125,6 +3149,118 @@
 "pet_rs_n_days_ago": 79.34,
 "poy_rs": 94.45,
 "spread_rs": 10.96
+}
+},
+{
+"id": "2026-12-24-7d",
+"made_on": "2026-12-24",
+"logged_ist": "2026-12-24 15:12 IST",
+"horizon_days": 7,
+"target_date": "2026-12-31",
+"model_version": "v1.14",
+"pred_pct": 0.0,
+"direction": "flat",
+"pred_poy_rs": 94.35,
+"error_band_rs": 6.88,
+"buy_call": "buy as needed",
+"raw_buy_call": "buy as needed",
+"model_has_edge": false,
+"import_call": null,
+"inputs": {
+"pta_cny": 5942.0,
+"meg_cny": 4978.0,
+"brent": 93.05,
+"usdinr": 92.85,
+"usdcny": 6.703,
+"inr_per_cny": 13.852,
+"pet_rs": 83.45,
+"spread_rs": 10.9,
+"poy_rs": 94.35,
+"features_pct": [
+-0.54,
+0.5,
+0.63
+],
+"weights": [
+0.0,
+0.0,
+0.0
+],
+"brent_lag_days": 0,
+"repo_pct": 6.0,
+"cc_rate_pct": 10.0,
+"carry_rs": 0.18,
+"duty_mult": 1.055,
+"import_rs": 99.54,
+"gap_month": "2026-11",
+"gap_pct": -3.13
+}
+},
+{
+"id": "2026-12-24-30d",
+"made_on": "2026-12-24",
+"logged_ist": "2026-12-24 15:12 IST",
+"horizon_days": 30,
+"target_date": "2027-01-23",
+"model_version": "v1.14",
+"pred_pct": 0.0,
+"direction": "flat",
+"pred_poy_rs": 94.35,
+"error_band_rs": 5.63,
+"buy_call": "buy as needed",
+"raw_buy_call": "buy as needed",
+"model_has_edge": false,
+"import_call": "imports look dearer than usual",
+"inputs": {
+"pta_cny": 5942.0,
+"meg_cny": 4978.0,
+"brent": 93.05,
+"usdinr": 92.85,
+"usdcny": 6.703,
+"inr_per_cny": 13.852,
+"pet_rs": 83.45,
+"spread_rs": 10.9,
+"poy_rs": 94.35,
+"features_pct": [
+0.43,
+1.36,
+-0.65
+],
+"weights": [
+0.0,
+0.0,
+0.0
+],
+"brent_lag_days": 0,
+"repo_pct": 6.0,
+"cc_rate_pct": 10.0,
+"carry_rs": 0.78,
+"duty_mult": 1.055,
+"import_rs": 99.54,
+"gap_month": "2026-11",
+"gap_pct": -3.13
+}
+},
+{
+"id": "2026-12-24-rule1",
+"kind": "rule1",
+"made_on": "2026-12-24",
+"logged_ist": "2026-12-24 15:12 IST",
+"horizon_days": 7,
+"target_date": "2026-12-31",
+"model_version": "v1.14",
+"buy_call": "buy small",
+"expected_move_rs": -0.45,
+"rule": {
+"days": 7,
+"pass_pct": 100,
+"band_pct": 1.0
+},
+"inputs": {
+"pet_rs": 83.45,
+"pet_rs_n_days_ago": 83.9,
+"poy_rs": 94.35,
+"spread_rs": 10.9
 }
 }
 ]
