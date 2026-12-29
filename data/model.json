@@ -289,7 +289,7 @@
   "latest_gap_pct": -3.13
  },
  "version": "v1.14",
- "updated_ist": "2026-12-29 15:48 IST",
+ "updated_ist": "2026-12-30 03:10 IST",
  "horizons": {
   "7": {
    "lag_days": 0,
@@ -340,7 +340,7 @@
    "error_band_basis": "80th percentile of back-test errors (too few live results yet)"
   }
  },
- "spread_rs": 10.83,
+ "spread_rs": 10.84,
  "backtest": {
   "7": {
    "n": 142,
@@ -379,11 +379,11 @@
   "backtest": {
    "n": 706,
    "start": "2024-01-22",
-   "hit_rate": 42.8,
+   "hit_rate": 42.9,
    "by_call": {
     "buy now": {
      "n": 225,
-     "hit_rate": 44.9
+     "hit_rate": 45.3
     },
     "buy small": {
      "n": 267,
@@ -414,6 +414,6 @@
   "30-day fx: weight set to 0: out-of-sample error was Rs 3.46/kg with it and Rs 3.44/kg without it, so it did not cut error by at least 1%.",
   "30-day: no variable has proven predictive value yet, so the forecast is 'no change' and the app makes no strong buy/wait call.",
   "Import check back-test: the month-ahead 'import gap' call (it assumes this month's gap persists) held 79.1% of the time over 43 months. Latest gap -3.13% (2026-11): imports look dearer than usual.",
-  "Rule of thumb 1 ('mills follow PTA/MEG within a week') back-test since 2024-01-22: right 42.8% of 706 days (buy now: 44.9% of 225, buy small: 43.4% of 267, wait: 39.7% of 214). On China data, not Indian mill quotes."
+  "Rule of thumb 1 ('mills follow PTA/MEG within a week') back-test since 2024-01-22: right 42.9% of 706 days (buy now: 45.3% of 225, buy small: 43.4% of 267, wait: 39.7% of 214). On China data, not Indian mill quotes."
  ]
 }
